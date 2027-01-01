@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nexvelor">
+  <defs>
+    <linearGradient id="nexGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0d1526" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M20 45V19L44 45V19" fill="none" stroke="url(#nexGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
