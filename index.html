@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d16">
+  <meta name="theme-color" content="#080c16">
   <meta name="color-scheme" content="dark">
 
   <title>Nexvelor — Cloud Infrastructure, Self-Hosted IT &amp; Solutions</title>
-  <meta name="description" content="Nexvelor is an IT venture founded by Pratik Mule for cloud infrastructure, self-hosted IT, and solutions services. Home to LinuxLab, DB PracticeLab, Sanskrit AI, and Nexvelor Cloud.">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Nexvelor: cloud infrastructure, self-hosted IT, and solutions by Pratik Mule. Home to LinuxLab, DB PracticeLab, Sanskrit AI, and Nexvelor Cloud.">
+  <meta name="author" content="Pratik Mule">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://nexvelor.qzz.io/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nexvelor">
   <meta property="og:title" content="Nexvelor — Cloud Infrastructure, Self-Hosted IT &amp; Solutions">
-  <meta property="og:description" content="IT venture founded by Pratik Mule for cloud infrastructure, self-hosted IT, and solutions services. Home to LinuxLab, DB PracticeLab, Sanskrit AI, and Nexvelor Cloud.">
+  <meta property="og:description" content="Cloud infrastructure, self-hosted IT, and solutions by Pratik Mule. Home to LinuxLab, DB PracticeLab, Sanskrit AI, and Nexvelor Cloud.">
   <meta property="og:url" content="https://nexvelor.qzz.io/">
   <meta property="og:image" content="https://nexvelor.qzz.io/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -35,35 +36,73 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://nexvelor.qzz.io/#organization",
-    "name": "Nexvelor",
-    "url": "https://nexvelor.qzz.io/",
-    "logo": "https://nexvelor.qzz.io/favicon.svg",
-    "image": "https://nexvelor.qzz.io/og-image.png",
-    "email": "mailto:pratikmule127@gmail.com",
-    "description": "Nexvelor is an IT venture for cloud infrastructure, self-hosted IT, and solutions services.",
-    "sameAs": [
-      "https://github.com/nexvelorcloud"
-    ],
-    "founder": {
-      "@type": "Person",
-      "name": "Pratik Mule",
-      "url": "https://pratikmule127.github.io/",
-      "image": "https://pratikmule127.github.io/images/profile/pratik-mule.jpeg",
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "certification",
-          "name": "Red Hat Certified System Administrator (RHCSA)"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "degree",
-          "name": "Master of Computer Applications (MCA)"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nexvelor.qzz.io/#website",
+        "name": "Nexvelor",
+        "url": "https://nexvelor.qzz.io/",
+        "description": "Nexvelor is an IT venture for cloud infrastructure, self-hosted IT, and solutions services.",
+        "publisher": {
+          "@id": "https://nexvelor.qzz.io/#organization"
         }
-      ]
-    }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nexvelor.qzz.io/#organization",
+        "name": "Nexvelor",
+        "url": "https://nexvelor.qzz.io/",
+        "logo": "https://nexvelor.qzz.io/favicon.svg",
+        "image": "https://nexvelor.qzz.io/og-image.png",
+        "email": "mailto:pratikmule127@gmail.com",
+        "description": "Nexvelor is an IT venture for cloud infrastructure, self-hosted IT, and solutions services.",
+        "founder": {
+          "@id": "https://pratikmule127.github.io/#pratik"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://pratikmule127.github.io/#pratik",
+        "identifier": "Q142309355",
+        "name": "Pratik Mule",
+        "alternateName": [
+          "Pratik Sudhakar Mule",
+          "pratikmule127",
+          "LearnWithPratik"
+        ],
+        "jobTitle": "Cloud Engineer and Linux Administrator",
+        "url": "https://pratikmule127.github.io/",
+        "image": "https://nexvelor.qzz.io/images/pratik-mule.webp",
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certification",
+            "name": "Red Hat Certified System Administrator (RHCSA)"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "Master of Computer Applications (MCA)"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/pratik-mule",
+          "https://www.wikidata.org/wiki/Q142309355"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nexvelor.qzz.io/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nexvelor.qzz.io/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -72,7 +111,7 @@
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Nexvelor home">
+      <a class="brand" href="/" aria-label="Nexvelor home">
         <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
           <defs>
             <linearGradient id="navBrandGrad" x1="0" y1="0" x2="1" y2="1">
@@ -102,7 +141,6 @@
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section class="hero" id="top">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
@@ -110,7 +148,7 @@
           <p class="eyebrow">Cloud Infrastructure &amp; Self-Hosted IT</p>
           <h1>Dependable cloud systems, built for clarity and control.</h1>
           <p class="hero-lead">
-            Nexvelor is an IT venture focused on cloud infrastructure, self-hosted IT, and practical solutions services — designed to be straightforward to run and easy to build on.
+            Nexvelor is an IT venture founded by Pratik Mule for cloud infrastructure, self-hosted IT, and solutions services.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">
@@ -123,38 +161,38 @@
           </div>
         </div>
 
-        <aside class="hero-panel" aria-label="Live Nexvelor platforms">
+        <aside class="hero-panel" aria-label="Nexvelor projects">
           <div class="panel-header">
-            <span class="panel-title">Live Platforms</span>
+            <span class="panel-title">Live Projects</span>
             <span class="panel-status">nexvelor.qzz.io</span>
           </div>
           <ul class="platform-list">
             <li>
-              <a href="https://linuxlab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+              <a href="/projects/linuxlab/">
                 <span class="platform-name">LinuxLab</span>
-                <span class="platform-meta">Browser Linux sandbox</span>
-                <span class="platform-arrow" aria-hidden="true">↗</span>
+                <span class="platform-meta">Free browser-based Linux sandbox</span>
+                <span class="platform-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
-              <a href="https://dblab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+              <a href="/projects/db-practicelab/">
                 <span class="platform-name">DB PracticeLab</span>
-                <span class="platform-meta">Browser database labs</span>
-                <span class="platform-arrow" aria-hidden="true">↗</span>
+                <span class="platform-meta">Practice databases in the browser</span>
+                <span class="platform-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
-              <a href="https://dev.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+              <a href="/projects/sanskrit-ai/">
                 <span class="platform-name">Sanskrit AI</span>
-                <span class="platform-meta">AI assistant for Sanskrit</span>
-                <span class="platform-arrow" aria-hidden="true">↗</span>
+                <span class="platform-meta">AI help for Sanskrit</span>
+                <span class="platform-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
-              <a href="https://app.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+              <a href="/projects/nexvelor-cloud/">
                 <span class="platform-name">Nexvelor Cloud</span>
-                <span class="platform-meta">Hosting &amp; containers</span>
-                <span class="platform-arrow" aria-hidden="true">↗</span>
+                <span class="platform-meta">Cloud hosting and container platform</span>
+                <span class="platform-arrow" aria-hidden="true">→</span>
               </a>
             </li>
           </ul>
@@ -162,14 +200,13 @@
       </div>
     </section>
 
-    <!-- Services -->
     <section class="section" id="services">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Services</p>
-          <h2>Focused IT infrastructure and solutions</h2>
+          <h2>Cloud infrastructure, self-hosted IT, and solutions</h2>
           <p class="section-subtitle">
-            Core capabilities built around clean architecture, self-hosted ownership, and practical day-to-day operations.
+            Core areas of work under Nexvelor.
           </p>
         </div>
 
@@ -182,7 +219,7 @@
             </div>
             <h3>Cloud Infrastructure</h3>
             <p>
-              Planning, deployment, and administration of cloud environments designed for stability, clear organization, and smooth maintenance.
+              Cloud infrastructure focused on clean architecture and reliable hosting environments.
             </p>
           </article>
 
@@ -197,7 +234,7 @@
             </div>
             <h3>Self-Hosted IT</h3>
             <p>
-              Practical self-hosted platforms and containerized application stacks that keep you in control of your software and data.
+              Self-hosted platforms and container-based setups built for clarity and ownership.
             </p>
           </article>
 
@@ -207,34 +244,33 @@
                 <path d="M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h3>IT Solutions</h3>
+            <h3>Solutions Services</h3>
             <p>
-              Tailored technical setups, automation, and web-accessible tools created to simplify real operational and learning workflows.
+              Practical IT solutions and browser-accessible tools built under Nexvelor.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
     <section class="section section-alt" id="projects">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Projects</p>
           <h2>Live tools and platforms</h2>
           <p class="section-subtitle">
-            Explore the browser-based labs, applications, and cloud platform built under Nexvelor.
+            Each project has its own overview page and links directly to the live application.
           </p>
         </div>
 
         <div class="card-grid card-grid-2">
           <article class="card project-card">
             <div class="project-top">
-              <h3>LinuxLab</h3>
+              <h3><a class="project-title-link" href="/projects/linuxlab/">LinuxLab</a></h3>
               <span class="status-pill">Live</span>
             </div>
             <p class="project-desc">
-              Browser-based Linux sandbox built for hands-on command-line exploration and learning directly in the browser.
+              Free browser-based Linux sandbox by Pratik Mule.
             </p>
             <ul class="tag-list" aria-label="LinuxLab topics">
               <li>Linux</li>
@@ -242,24 +278,22 @@
               <li>Containers</li>
             </ul>
             <div class="project-links">
-              <a class="text-link text-link-primary" href="https://linuxlab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
-                Open Live Site
-                <span aria-hidden="true">↗</span>
+              <a class="text-link text-link-primary" href="/projects/linuxlab/">
+                LinuxLab overview <span aria-hidden="true">→</span>
               </a>
-              <a class="text-link" href="https://github.com/pratikmule127/linuxlab-online" target="_blank" rel="noopener noreferrer">
-                GitHub
-                <span aria-hidden="true">↗</span>
+              <a class="text-link" href="https://linuxlab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+                Open LinuxLab <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
 
           <article class="card project-card">
             <div class="project-top">
-              <h3>DB PracticeLab</h3>
+              <h3><a class="project-title-link" href="/projects/db-practicelab/">DB PracticeLab</a></h3>
               <span class="status-pill">Live</span>
             </div>
             <p class="project-desc">
-              Practice databases in the browser with an accessible environment for working through SQL queries and exercises.
+              Practice databases in your browser, built by Pratik Mule.
             </p>
             <ul class="tag-list" aria-label="DB PracticeLab topics">
               <li>Databases</li>
@@ -267,24 +301,22 @@
               <li>Browser Lab</li>
             </ul>
             <div class="project-links">
-              <a class="text-link text-link-primary" href="https://dblab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
-                Open Live Site
-                <span aria-hidden="true">↗</span>
+              <a class="text-link text-link-primary" href="/projects/db-practicelab/">
+                DB PracticeLab overview <span aria-hidden="true">→</span>
               </a>
-              <a class="text-link" href="https://github.com/nexvelorcloud/db-practice-lab" target="_blank" rel="noopener noreferrer">
-                GitHub
-                <span aria-hidden="true">↗</span>
+              <a class="text-link" href="https://dblab.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+                Open DB PracticeLab <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
 
           <article class="card project-card">
             <div class="project-top">
-              <h3>Sanskrit AI <span class="sanskrit-sub" lang="sa">(संस्कृत AI)</span></h3>
+              <h3><a class="project-title-link" href="/projects/sanskrit-ai/">Sanskrit AI <span class="sanskrit-sub" lang="sa">(संस्कृत AI)</span></a></h3>
               <span class="status-pill">Live</span>
             </div>
             <p class="project-desc">
-              AI help for Sanskrit featuring chat, translation, grammar, shloka, and transliteration. Co-built by Pratik Mule and Danny.
+              AI help for Sanskrit: chat, translation, grammar, shloka and transliteration. Co-built by Pratik Mule and Danny.
             </p>
             <ul class="tag-list" aria-label="Sanskrit AI topics">
               <li>AI Assistant</li>
@@ -292,20 +324,22 @@
               <li>Multilingual</li>
             </ul>
             <div class="project-links">
-              <a class="text-link text-link-primary" href="https://dev.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
-                Open Live Site
-                <span aria-hidden="true">↗</span>
+              <a class="text-link text-link-primary" href="/projects/sanskrit-ai/">
+                Sanskrit AI overview <span aria-hidden="true">→</span>
+              </a>
+              <a class="text-link" href="https://dev.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+                Open Sanskrit AI <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
 
           <article class="card project-card">
             <div class="project-top">
-              <h3>Nexvelor Cloud</h3>
+              <h3><a class="project-title-link" href="/projects/nexvelor-cloud/">Nexvelor Cloud</a></h3>
               <span class="status-pill">Live</span>
             </div>
             <p class="project-desc">
-              Cloud hosting and container platform supporting self-hosted applications and Nexvelor deployments.
+              Cloud hosting and container platform.
             </p>
             <ul class="tag-list" aria-label="Nexvelor Cloud topics">
               <li>Cloud Hosting</li>
@@ -313,9 +347,11 @@
               <li>Self-Hosted</li>
             </ul>
             <div class="project-links">
-              <a class="text-link text-link-primary" href="https://app.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
-                Open Live Site
-                <span aria-hidden="true">↗</span>
+              <a class="text-link text-link-primary" href="/projects/nexvelor-cloud/">
+                Nexvelor Cloud overview <span aria-hidden="true">→</span>
+              </a>
+              <a class="text-link" href="https://app.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+                Open Nexvelor Cloud <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
@@ -323,44 +359,44 @@
       </div>
     </section>
 
-    <!-- About the Founder -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">About the Founder</p>
-          <h2>Built with hands-on systems engineering</h2>
+          <h2>Founded by Pratik Mule</h2>
         </div>
 
         <article class="card founder-card">
           <div class="founder-photo-wrap">
             <img
               class="founder-photo"
-              src="https://pratikmule127.github.io/images/profile/pratik-mule.jpeg"
-              alt="Portrait of Pratik Mule, Founder of Nexvelor"
-              width="240"
-              height="240"
+              src="/images/pratik-mule.webp"
+              alt="Portrait of Pratik Mule, Cloud Engineer, Linux Administrator, and Founder of Nexvelor"
+              width="460"
+              height="460"
               loading="lazy"
               decoding="async"
             >
           </div>
           <div class="founder-body">
             <h3>Pratik Mule</h3>
-            <p class="founder-role">Founder, Nexvelor</p>
+            <p class="founder-role">Cloud Engineer, Linux Administrator &amp; Founder of Nexvelor</p>
             <ul class="tag-list credential-list" aria-label="Credentials">
               <li class="credential-pill">RHCSA</li>
               <li class="credential-pill">MCA</li>
             </ul>
             <p class="founder-bio">
-              Pratik Mule is the founder of Nexvelor, a venture dedicated to cloud infrastructure, self-hosted IT, and practical technical solutions. He holds a Master of Computer Applications (MCA) degree and the Red Hat Certified System Administrator (RHCSA) certification, and builds browser-accessible labs and platforms through Nexvelor.
+              Pratik Mule is a Linux and cloud engineer building Nexvelor, a venture for cloud infrastructure, self-hosted IT, and solutions services. He holds a Master of Computer Applications (MCA) degree and the Red Hat Certified System Administrator (RHCSA) certification.
             </p>
             <div class="founder-links">
               <a class="btn btn-secondary btn-sm" href="https://pratikmule127.github.io/" target="_blank" rel="noopener noreferrer">
-                View Portfolio
-                <span aria-hidden="true">↗</span>
+                Visit Pratik Mule's Portfolio <span aria-hidden="true">↗</span>
               </a>
-              <a class="text-link" href="https://github.com/nexvelorcloud" target="_blank" rel="noopener noreferrer">
-                Nexvelor GitHub
-                <span aria-hidden="true">↗</span>
+              <a class="text-link" href="https://www.linkedin.com/in/pratik-mule" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://www.wikidata.org/wiki/Q142309355" target="_blank" rel="noopener noreferrer">
+                Wikidata (Q142309355) <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -368,15 +404,14 @@
       </div>
     </section>
 
-    <!-- Contact -->
     <section class="section section-alt" id="contact">
       <div class="container">
         <div class="card contact-card">
           <div class="contact-copy">
             <p class="eyebrow">Contact</p>
-            <h2>Start a conversation</h2>
+            <h2>Get in touch with Nexvelor</h2>
             <p class="section-subtitle">
-              Reach out directly for inquiries about cloud infrastructure, self-hosted IT, or Nexvelor projects.
+              Contact Pratik Mule directly for inquiries about Nexvelor and its projects.
             </p>
           </div>
 
@@ -393,10 +428,10 @@
             <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
             <div class="contact-links">
               <a class="text-link" href="https://pratikmule127.github.io/" target="_blank" rel="noopener noreferrer">
-                Founder Portfolio <span aria-hidden="true">↗</span>
+                Pratik Mule's Portfolio <span aria-hidden="true">↗</span>
               </a>
-              <a class="text-link" href="https://github.com/nexvelorcloud" target="_blank" rel="noopener noreferrer">
-                GitHub <span aria-hidden="true">↗</span>
+              <a class="text-link" href="https://www.linkedin.com/in/pratik-mule" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -413,8 +448,10 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#about">Founder</a>
+        <a href="/projects/linuxlab/">LinuxLab</a>
+        <a href="/projects/db-practicelab/">DB PracticeLab</a>
+        <a href="/projects/sanskrit-ai/">Sanskrit AI</a>
+        <a href="/projects/nexvelor-cloud/">Nexvelor Cloud</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>

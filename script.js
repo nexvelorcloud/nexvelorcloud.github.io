@@ -104,8 +104,7 @@
         var temp = document.createElement("textarea");
         temp.value = email;
         temp.setAttribute("readonly", "");
-        temp.style.position = "absolute";
-        temp.style.left = "-9999px";
+        temp.className = "visually-hidden";
         document.body.appendChild(temp);
         temp.select();
         try {

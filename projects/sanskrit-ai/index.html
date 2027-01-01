@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c16">
+  <meta name="color-scheme" content="dark">
+
+  <title>Sanskrit AI (संस्कृत AI) — AI Help for Sanskrit | Nexvelor</title>
+  <meta name="description" content="AI assistant for learning Sanskrit with chat, translation, grammar, shlokas and transliteration. Co-built by Pratik Mule and Danny. Verify with scriptures.">
+  <meta name="author" content="Pratik Mule, Danny">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://nexvelor.qzz.io/projects/sanskrit-ai/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nexvelor">
+  <meta property="og:title" content="Sanskrit AI (संस्कृत AI) — AI Help for Sanskrit | Nexvelor">
+  <meta property="og:description" content="AI assistant for learning Sanskrit with chat, translation, grammar, shlokas and transliteration. Co-built by Pratik Mule and Danny.">
+  <meta property="og:url" content="https://nexvelor.qzz.io/projects/sanskrit-ai/">
+  <meta property="og:image" content="https://nexvelor.qzz.io/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nexvelor — Cloud Infrastructure, Self-Hosted IT and Solutions">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sanskrit AI (संस्कृत AI) — AI Help for Sanskrit | Nexvelor">
+  <meta name="twitter:description" content="AI assistant for learning Sanskrit with chat, translation, grammar, shlokas and transliteration. Co-built by Pratik Mule and Danny.">
+  <meta name="twitter:image" content="https://nexvelor.qzz.io/og-image.png">
+  <meta name="twitter:image:alt" content="Nexvelor — Cloud Infrastructure, Self-Hosted IT and Solutions">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nexvelor.qzz.io/#website",
+        "name": "Nexvelor",
+        "url": "https://nexvelor.qzz.io/",
+        "publisher": {
+          "@id": "https://nexvelor.qzz.io/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nexvelor.qzz.io/#organization",
+        "name": "Nexvelor",
+        "url": "https://nexvelor.qzz.io/",
+        "logo": "https://nexvelor.qzz.io/favicon.svg",
+        "founder": {
+          "@id": "https://pratikmule127.github.io/#pratik"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://pratikmule127.github.io/#pratik",
+        "identifier": "Q142309355",
+        "name": "Pratik Mule",
+        "url": "https://pratikmule127.github.io/",
+        "image": "https://nexvelor.qzz.io/images/pratik-mule.webp",
+        "sameAs": [
+          "https://www.linkedin.com/in/pratik-mule",
+          "https://www.wikidata.org/wiki/Q142309355"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nexvelor.qzz.io/projects/sanskrit-ai/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nexvelor.qzz.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://nexvelor.qzz.io/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sanskrit AI",
+            "item": "https://nexvelor.qzz.io/projects/sanskrit-ai/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://nexvelor.qzz.io/projects/sanskrit-ai/#software",
+        "name": "Sanskrit AI (संस्कृत AI)",
+        "description": "AI help for Sanskrit: chat, translation, grammar, shloka and transliteration. Co-built by Pratik Mule and Danny. Verify with scriptures.",
+        "url": "https://dev.nexvelor.qzz.io/",
+        "mainEntityOfPage": "https://nexvelor.qzz.io/projects/sanskrit-ai/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "keywords": "AI Assistant, Sanskrit, Multilingual",
+        "publisher": {
+          "@id": "https://nexvelor.qzz.io/#organization"
+        },
+        "creator": [
+          {
+            "@id": "https://pratikmule127.github.io/#pratik"
+          },
+          {
+            "@type": "Person",
+            "name": "Danny"
+          }
+        ],
+        "author": [
+          {
+            "@id": "https://pratikmule127.github.io/#pratik"
+          },
+          {
+            "@type": "Person",
+            "name": "Danny"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Nexvelor home">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <defs>
+            <linearGradient id="navBrandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#60a5fa"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0d1526" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+          <path d="M20 45V19L44 45V19" fill="none" stroke="url(#navBrandGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Nexvelor</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/#projects" class="is-active">Projects</a>
+        <a href="/#about">Founder</a>
+        <a class="nav-cta" href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container detail-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/#projects">Projects</a></li>
+            <li aria-current="page">Sanskrit AI</li>
+          </ol>
+        </nav>
+
+        <div class="detail-title-row">
+          <h1>Sanskrit AI <span class="sanskrit-sub" lang="sa">(संस्कृत AI)</span></h1>
+          <span class="status-pill">Live</span>
+        </div>
+        <p class="detail-lead">AI help for Sanskrit: chat, translation, grammar, shloka and transliteration.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://dev.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">
+            Open Sanskrit AI <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-secondary" href="https://pratikmule127.github.io/projects/html/sanskrit-ai.html" target="_blank" rel="noopener noreferrer">
+            Sanskrit AI on Pratik Mule's Portfolio <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container detail-layout">
+        <div class="detail-main">
+          <article class="card detail-card">
+            <h2>Overview</h2>
+            <p>Sanskrit AI is an AI assistant for learning Sanskrit with chat, translation, grammar, shlokas and transliteration.</p>
+            <p>It is co-built by Pratik Mule and Danny, and covers multilingual AI assistance for Sanskrit.</p>
+            <p class="detail-note">Note: Verify with scriptures.</p>
+          </article>
+
+          <article class="card detail-card">
+            <h2>Creators</h2>
+            <p>Co-built by Pratik Mule and Danny.</p>
+            <div class="creator-chip">
+              <img
+                class="creator-avatar"
+                src="/images/pratik-mule.webp"
+                alt="Portrait of Pratik Mule, co-creator of Sanskrit AI and Founder of Nexvelor"
+                width="460"
+                height="460"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="creator-meta">
+                <strong>Pratik Mule &amp; Danny</strong>
+                <span>Pratik Mule: RHCSA · MCA · Founder of Nexvelor</span>
+              </div>
+            </div>
+            <div class="detail-links-row">
+              <a class="text-link text-link-primary" href="https://pratikmule127.github.io/" target="_blank" rel="noopener noreferrer">
+                Visit Pratik Mule's Portfolio <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://www.linkedin.com/in/pratik-mule" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://www.wikidata.org/wiki/Q142309355" target="_blank" rel="noopener noreferrer">
+                Wikidata (Q142309355) <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="card detail-card" aria-label="Sanskrit AI summary">
+          <h2>Project Facts</h2>
+          <dl class="fact-list">
+            <div>
+              <dt>Status</dt>
+              <dd>Live</dd>
+            </div>
+            <div>
+              <dt>Live URL</dt>
+              <dd><a href="https://dev.nexvelor.qzz.io/" target="_blank" rel="noopener noreferrer">dev.nexvelor.qzz.io</a></dd>
+            </div>
+            <div>
+              <dt>Creators</dt>
+              <dd><a href="https://pratikmule127.github.io/" target="_blank" rel="noopener noreferrer">Pratik Mule</a> and Danny</dd>
+            </div>
+            <div>
+              <dt>Topics</dt>
+              <dd>AI Assistant, Sanskrit, Multilingual</dd>
+            </div>
+            <div>
+              <dt>Portfolio Page</dt>
+              <dd><a href="https://pratikmule127.github.io/projects/html/sanskrit-ai.html" target="_blank" rel="noopener noreferrer">Sanskrit AI details on portfolio</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">More Projects</p>
+          <h2>Explore other Nexvelor projects</h2>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="card related-card">
+            <h3>LinuxLab</h3>
+            <p>Free browser-based Linux sandbox by Pratik Mule.</p>
+            <a class="text-link text-link-primary" href="/projects/linuxlab/">
+              LinuxLab overview <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="card related-card">
+            <h3>DB PracticeLab</h3>
+            <p>Practice databases in your browser, built by Pratik Mule.</p>
+            <a class="text-link text-link-primary" href="/projects/db-practicelab/">
+              DB PracticeLab overview <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="card related-card">
+            <h3>Nexvelor Cloud</h3>
+            <p>Cloud hosting and container platform.</p>
+            <a class="text-link text-link-primary" href="/projects/nexvelor-cloud/">
+              Nexvelor Cloud overview <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Nexvelor</span>
+        <span class="footer-copy">© <span id="year">2027</span> Nexvelor · Founded by Pratik Mule</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/projects/linuxlab/">LinuxLab</a>
+        <a href="/projects/db-practicelab/">DB PracticeLab</a>
+        <a href="/projects/sanskrit-ai/">Sanskrit AI</a>
+        <a href="/projects/nexvelor-cloud/">Nexvelor Cloud</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
